@@ -5,7 +5,6 @@ These are the features we plan to implement in the future
 - Translation into different languages (if possible/anyone is interested)
 - Create Linux release
 - Load icons from Satisfactory `.pak` files
-- Dark mode
 
 ## Production Planning
 
