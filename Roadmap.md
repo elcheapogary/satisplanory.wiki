@@ -6,16 +6,23 @@ These are the features we plan to implement in the future
 - Create Linux release
 - Load icons from Satisfactory `.pak` files
 
+## Codex
+
+- Add recipe analysis to codex
+
 ## Production Planning
 
-- Save production plans
-- Export production plans to file/pastebin
 - Split input resources for recipe in graph
-- Production overview screen with as much details as we can
+- Add recipe overview to production plan overview screen
+- Add space usage to plan overview
+- Add more power UI stuff after u6 lands
 - Ability to make notes per recipe/graph node
 - Ability to mark nodes as complete etc
 - Ability to change plan/input by interacting with results/graph
 - Add optimization target minimizing item potential sink points loss
+- Add optimization target for space usage
+- Add resource scarcity to non-resource input items
+- Add ability to set overclocking target, global/per recipe
 
 ## Save loading
 
