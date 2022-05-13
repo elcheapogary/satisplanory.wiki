@@ -9,11 +9,13 @@ These are the features we plan to implement in the future
 ## Production Planning
 
 - Save production plans
+- Export production plans to file/pastebin
 - Split input resources for recipe in graph
 - Production overview screen with as much details as we can
 - Ability to make notes per recipe/graph node
 - Ability to mark nodes as complete etc
 - Ability to change plan/input by interacting with results/graph
+- Add optimization target minimizing item potential sink points loss
 
 ## Save loading
 
